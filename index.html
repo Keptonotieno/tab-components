@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Tab Component</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="tab-container">
+
+                    <!-- Tab Navigation -->
+                    <ul class="nav nav-tabs" id="myTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home" type="button" role="tab" aria-controls="home" aria-selected="true">
+                                <i class="fas fa-home me-2"></i>Home
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="features-tab" data-bs-toggle="tab" data-bs-target="#features" type="button" role="tab" aria-controls="features" aria-selected="false">
+                                <i class="fas fa-star me-2"></i>Features
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="team-tab" data-bs-toggle="tab" data-bs-target="#team" type="button" role="tab" aria-controls="team" aria-selected="false">
+                                <i class="fas fa-users me-2"></i>Team
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact" type="button" role="tab" aria-controls="contact" aria-selected="false">
+                                <i class="fas fa-envelope me-2"></i>Contact
+                            </button>
+                        </li>
+                    </ul>
+
+                    <!-- Tab Content -->
+                    <div class="tab-content" id="myTabsContent">
+                        <!-- Home Tab -->
+                        <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
+                            <div class="text-center">
+                                <h1 class="display-4 mb-4">Welcome to Our Platform</h1>
+                                <p class="lead mb-4">
+                                    Discover amazing features and connect with our incredible team. 
+                                    This modern tab component showcases different sections of our website.
+                                </p>
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="icon-box mx-auto">
+                                            <i class="fas fa-rocket fa-2x text-primary"></i>
+                                        </div>
+                                        <h5>Fast Performance</h5>
+                                        <p>Lightning-fast loading times and smooth interactions.</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="icon-box mx-auto">
+                                            <i class="fas fa-shield-alt fa-2x text-success"></i>
+                                        </div>
+                                        <h5>Secure & Reliable</h5>
+                                        <p>Bank-level security with 99.9% uptime guarantee.</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="icon-box mx-auto">
+                                            <i class="fas fa-heart fa-2x text-danger"></i>
+                                        </div>
+                                        <h5>User-Friendly</h5>
+                                        <p>Intuitive design that puts user experience first.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Features Tab -->
+                        <div class="tab-pane fade" id="features" role="tabpanel" aria-labelledby="features-tab">
+                            <h2 class="mb-4">Amazing Features</h2>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="feature-card">
+                                        <div class="icon-box">
+                                            <i class="fas fa-mobile-alt fa-2x"></i>
+                                        </div>
+                                        <h5>Responsive Design</h5>
+                                        <p>Perfectly optimized for all devices - desktop, tablet, and mobile. Your content looks amazing everywhere.</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="feature-card">
+                                        <div class="icon-box">
+                                            <i class="fas fa-palette fa-2x"></i>
+                                        </div>
+                                        <h5>Beautiful UI</h5>
+                                        <p>Modern, clean design with smooth animations and delightful user interactions that engage your audience.</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="feature-card">
+                                        <div class="icon-box">
+                                            <i class="fas fa-cog fa-2x"></i>
+                                        </div>
+                                        <h5>Easy Customization</h5>
+                                        <p>Highly customizable components that can be easily modified to match your brand and requirements.</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="feature-card">
+                                        <div class="icon-box">
+                                            <i class="fas fa-chart-line fa-2x"></i>
+                                        </div>
+                                        <h5>Performance Optimized</h5>
+                                        <p>Built with performance in mind. Fast loading times and smooth animations for the best user experience.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Team Tab -->
+                        <div class="tab-pane fade" id="team" role="tabpanel" aria-labelledby="team-tab">
+                            <h2 class="mb-4 text-center">Meet Our Team</h2>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="team-member">
+                                        <div class="team-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+
+                                        <h5>Sarah Johnson</h5>
+                                        <p class="text-muted">Lead Designer</p>
+                                        <p>Creative visionary with 8+ years of experience in UI/UX design. Passionate about creating beautiful, functional interfaces.</p>
+                                        <div class="social-links">
+                                            <a href="#" class="btn btn-outline-primary btn-sm me-2">
+                                                <i class="fab fa-linkedin"></i>
+                                            </a>
+                                            <a href="#" class="btn btn-outline-info btn-sm">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="team-member">
+                                        <div class="team-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <h5>Michael Chen</h5>
+                                        <p class="text-muted">Senior Developer</p>
+                                        <p>Full-stack developer specializing in modern web technologies. Loves building scalable, performant applications.</p>
+                                        <div class="social-links">
+                                            <a href="#" class="btn btn-outline-primary btn-sm me-2">
+                                                <i class="fab fa-linkedin"></i>
+                                            </a>
+                                            <a href="#" class="btn btn-outline-dark btn-sm">
+                                                <i class="fab fa-github"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="team-member">
+                                        <div class="team-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <h5>Emily Rodriguez</h5>
+                                        <p class="text-muted">Product Manager</p>
+                                        <p>Strategic thinker who bridges the gap between business goals and user needs. Expert in agile methodologies.</p>
+                                        <div class="social-links">
+                                            <a href="#" class="btn btn-outline-primary btn-sm me-2">
+                                                <i class="fab fa-linkedin"></i>
+                                            </a>
+                                            <a href="#" class="btn btn-outline-info btn-sm">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact Tab -->
+                        <div class="tab-pane fade" id="contact" role="tabpanel" aria-labelledby="contact-tab">
+                            <h2 class="mb-4">Get In Touch</h2>
+                            <div class="row">
+                                <div class="col-md-8">
+                                    <form class="contact-form">
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label for="firstName" class="form-label">First Name</label>
+                                                <input type="text" class="form-control" id="firstName" placeholder="John">
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label for="lastName" class="form-label">Last Name</label>
+                                                <input type="text" class="form-control" id="lastName" placeholder="Doe">
+                                            </div>
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label for="email" class="form-label">Email Address</label>
+                                            <input type="email" class="form-control" id="email" placeholder="john@example.com">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="subject" class="form-label">Subject</label>
+                                            <input type="text" class="form-control" id="subject" placeholder="How can we help?">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="message" class="form-label">Message</label>
+                                            <textarea class="form-control" id="message" rows="5" placeholder="Tell us more about your inquiry..."></textarea>
+                                        </div>
+                                        <button type="submit" class="btn btn-gradient">
+                                            <i class="fas fa-paper-plane me-2"></i>Send Message
+                                        </button>
+                                    </form>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="contact-info">
+                                        <h5>Contact Information</h5>
+                                        <div class="contact-item mb-3">
+                                            <i class="fas fa-map-marker-alt text-primary me-3"></i>
+                                            <div>
+                                                <strong>Address</strong><br>
+                                                123 Business Street<br>
+                                                Suite 100<br>
+                                                New York, NY 10001
+                                            </div>
+                                        </div>
+
+                                        <div class="contact-item mb-3">
+                                            <i class="fas fa-phone text-success me-3"></i>
+                                            <div>
+                                                <strong>Phone</strong><br>
+                                                +1 (555) 123-4567
+                                            </div>
+                                        </div>
+
+                                        <div class="contact-item mb-3">
+                                            <i class="fas fa-envelope text-info me-3"></i>
+                                            <div>
+                                                <strong>Email</strong><br>
+                                                hello@company.com
+                                            </div>
+                                        </div>
+
+                                        
+                                        <div class="contact-item">
+                                            <i class="fas fa-clock text-warning me-3"></i>
+                                            <div>
+                                                <strong>Business Hours</strong><br>
+                                                Mon - Fri: 9:00 AM - 6:00 PM<br>
+                                                Saturday: 10:00 AM - 4:00 PM<br>
+                                                Sunday: Closed
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
